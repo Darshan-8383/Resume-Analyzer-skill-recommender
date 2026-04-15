@@ -1,0 +1,38 @@
+JOHN DOE
+Frontend & Backend Developer
+Email: john.doe@email.com | GitHub: github.com/johndoe | LinkedIn: linkedin.com/in/johndoe
+
+SUMMARY
+Passionate software developer with 3 years of experience building web applications.
+Skilled in modern JavaScript frameworks, PHP backends, and database design.
+
+TECHNICAL SKILLS
+Languages:    JavaScript, PHP, Python, HTML5, CSS3, SQL
+Frameworks:   React, Bootstrap, jQuery, Node.js
+Databases:    MySQL, MongoDB, Redis
+Tools:        Git, Docker, Linux, REST API
+Other:        Responsive Design, Agile, JSON, XML
+
+WORK EXPERIENCE
+Full Stack Developer — Acme Corp (2022–Present)
+- Built responsive web applications using HTML, CSS, JavaScript, and React
+- Developed PHP REST API backends connected to MySQL databases
+- Containerised services using Docker and managed deployments on Linux servers
+- Used Git for version control and collaborated in Agile sprints
+
+Junior Web Developer — Startup XYZ (2021–2022)
+- Created dynamic pages with jQuery and Bootstrap
+- Wrote SQL queries and maintained MySQL databases
+- Integrated third-party REST APIs into PHP applications
+
+EDUCATION
+B.Tech in Computer Science — State University (2021)
+
+PROJECTS
+1. E-Commerce Platform — HTML, CSS, JavaScript, PHP, MySQL, Bootstrap
+2. Task Manager API — Node.js, MongoDB, REST API, Docker
+3. Data Dashboard — Python, Pandas, SQL, Data Visualization
+
+CERTIFICATIONS
+- AWS Cloud Practitioner (2023)
+- Meta Frontend Developer Certificate (2022)

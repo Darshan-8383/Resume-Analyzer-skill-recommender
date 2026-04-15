@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    skills.xml - Job Roles and Required Skills Database
+    Each <role> contains a name and a list of required <skill> elements.
+    Add or modify roles and skills as needed.
+-->
+<jobs>
+
+    <role id="1">
+        <name>Web Developer</name>
+        <icon>🌐</icon>
+        <description>Builds and maintains websites and web applications</description>
+        <skills>
+            <skill>HTML</skill>
+            <skill>CSS</skill>
+            <skill>JavaScript</skill>
+            <skill>PHP</skill>
+            <skill>MySQL</skill>
+            <skill>Git</skill>
+            <skill>Bootstrap</skill>
+            <skill>jQuery</skill>
+            <skill>REST API</skill>
+            <skill>Responsive Design</skill>
+        </skills>
+    </role>
+
+    <role id="2">
+        <name>Data Analyst</name>
+        <icon>📊</icon>
+        <description>Analyzes data to extract insights and support decisions</description>
+        <skills>
+            <skill>Python</skill>
+            <skill>SQL</skill>
+            <skill>Excel</skill>
+            <skill>Tableau</skill>
+            <skill>Power BI</skill>
+            <skill>Statistics</skill>
+            <skill>Pandas</skill>
+            <skill>NumPy</skill>
+            <skill>Data Visualization</skill>
+            <skill>R</skill>
+        </skills>
+    </role>
+
+    <role id="3">
+        <name>Java Developer</name>
+        <icon>☕</icon>
+        <description>Develops enterprise-grade applications using Java</description>
+        <skills>
+            <skill>Java</skill>
+            <skill>Spring Boot</skill>
+            <skill>Maven</skill>
+            <skill>Hibernate</skill>
+            <skill>MySQL</skill>
+            <skill>REST API</skill>
+            <skill>Git</skill>
+            <skill>JUnit</skill>
+            <skill>Microservices</skill>
+            <skill>Docker</skill>
+        </skills>
+    </role>
+
+    <role id="4">
+        <name>Machine Learning Engineer</name>
+        <icon>🤖</icon>
+        <description>Designs and implements machine learning models and pipelines</description>
+        <skills>
+            <skill>Python</skill>
+            <skill>TensorFlow</skill>
+            <skill>Scikit-learn</skill>
+            <skill>Pandas</skill>
+            <skill>NumPy</skill>
+            <skill>Deep Learning</skill>
+            <skill>Statistics</skill>
+            <skill>SQL</skill>
+            <skill>Git</skill>
+            <skill>Keras</skill>
+        </skills>
+    </role>
+
+    <role id="5">
+        <name>DevOps Engineer</name>
+        <icon>⚙️</icon>
+        <description>Manages CI/CD pipelines, infrastructure, and deployments</description>
+        <skills>
+            <skill>Docker</skill>
+            <skill>Kubernetes</skill>
+            <skill>Linux</skill>
+            <skill>Git</skill>
+            <skill>AWS</skill>
+            <skill>Jenkins</skill>
+            <skill>Ansible</skill>
+            <skill>Terraform</skill>
+            <skill>Python</skill>
+            <skill>Bash</skill>
+        </skills>
+    </role>
+
+    <role id="6">
+        <name>Frontend Developer</name>
+        <icon>🎨</icon>
+        <description>Specializes in user interfaces and client-side experiences</description>
+        <skills>
+            <skill>HTML</skill>
+            <skill>CSS</skill>
+            <skill>JavaScript</skill>
+            <skill>React</skill>
+            <skill>TypeScript</skill>
+            <skill>Git</skill>
+            <skill>Responsive Design</skill>
+            <skill>Bootstrap</skill>
+            <skill>REST API</skill>
+            <skill>Webpack</skill>
+        </skills>
+    </role>
+
+    <role id="7">
+        <name>Backend Developer</name>
+        <icon>🔧</icon>
+        <description>Develops server-side logic, databases, and APIs</description>
+        <skills>
+            <skill>Python</skill>
+            <skill>Node.js</skill>
+            <skill>SQL</skill>
+            <skill>MongoDB</skill>
+            <skill>REST API</skill>
+            <skill>Git</skill>
+            <skill>Docker</skill>
+            <skill>Linux</skill>
+            <skill>PHP</skill>
+            <skill>Redis</skill>
+        </skills>
+    </role>
+
+    <role id="8">
+        <name>Android Developer</name>
+        <icon>📱</icon>
+        <description>Builds native Android mobile applications</description>
+        <skills>
+            <skill>Java</skill>
+            <skill>Kotlin</skill>
+            <skill>Android SDK</skill>
+            <skill>XML</skill>
+            <skill>REST API</skill>
+            <skill>Git</skill>
+            <skill>SQLite</skill>
+            <skill>Firebase</skill>
+            <skill>MVP</skill>
+            <skill>Gradle</skill>
+        </skills>
+    </role>
+
+</jobs>
